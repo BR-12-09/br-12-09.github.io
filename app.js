@@ -95,14 +95,14 @@ $('cards').addEventListener('click',e=>{
   if(!button)return;
   const p=screens().find(p=>p.id===button.dataset.open);
   if(p.study)return studies[p.study](p);
-  if(p.id==='bitcoin')return bitcoin(p);
+  if(p.id==='bitcoin')return showBitcoinResults(p);
   if(p.id==='energy')return energy(p);
   const notes=p.id==='motogp'?t('Tape « vinales » ou « 12 » pour retrouver Maverick Viñales et son historique. La démo utilise une copie locale des données de 2025.','Try “vinales” or “12” to see Maverick Viñales and his past teams. This French demo runs on a local copy of the 2025 data.'):t('Avec Bob, ouvre les créneaux du cours de Python. Demande une réservation, puis passe sur le compte d’Alice pour l’accepter. Les comptes sont fictifs et la démo se réinitialise à la fermeture.','As Bob, open “Créneaux” for Python and request a slot. Switch to Alice to accept it. The French demo uses fictional accounts and resets when closed.');
   const url='demos/'+p.id+'.html';
   show(p.name,'<p>'+notes+'</p>'+projectLinks(p,link(url,t('Ouvrir dans un onglet','Open in a new tab')))+
     '<iframe lang="fr" title="'+p.name+'" src="'+url+'"></iframe><p class="stack">'+p.tools+'</p><br>',true);
 });
-function bitcoin(p){
+function showBitcoinResults(p){
   const models=[t('Toujours prédire une hausse','Always predict a rise'),t('Prix et volume · 3 variables','Price and volume · 3 features'),t('Prix et volume · 8 variables','Price and volume · 8 features')];
   show(p.name,'<p>'+t('J’ai entraîné deux régressions logistiques sur 42 742 observations de 2018 à 2022. Je les ai ensuite évaluées sur les mêmes 17 413 heures en 2023 et 2024.','I trained two logistic regressions on 42,742 observations from 2018 to 2022. Both models were tested on the same 17,413 hours in 2023 and 2024.')+'</p>'+
     '<div class="filters"><label>'+t("Mesure","Metric")+'<select id="metric"><option>'+t('Part de prédictions correctes','Accuracy')+'</option><option>ROC AUC</option></select></label></div>'+
