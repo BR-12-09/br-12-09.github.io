@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Baptiste Ribeyrol, ingénieur en data science et IA diplômé de l’ESIEE Paris. Six projets en IA générative, vision par ordinateur, data engineering et développement. Expériences chez Thales et DotVision.">
+  <link rel="canonical" href="https://br-12-09.github.io/">
+  <link rel="alternate" hreflang="fr" href="https://br-12-09.github.io/">
+  <link rel="alternate" hreflang="en" href="https://br-12-09.github.io/?lang=en">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Baptiste Ribeyrol · Data Science &amp; IA">
+  <meta property="og:description" content="Six projets en IA et data, des démonstrations interactives et mon parcours chez Thales et DotVision.">
+  <meta property="og:url" content="https://br-12-09.github.io/">
+  <meta property="og:image" content="https://br-12-09.github.io/assets/baptiste.png">
+  <meta property="og:image:alt" content="Baptiste Ribeyrol">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="theme-color" content="#ffffff">
+  <title>Baptiste Ribeyrol · Ingénieur Data Science &amp; IA</title>
+  <link rel="icon" href="assets/br.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/generation.js"></script>
+  <script defer src="projects.js"></script>
+  <script defer src="studies.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.55 11.55 0 0 0-3.65 22.51c.58.11.79-.25.79-.56v-2.22c-3.22.7-3.9-1.37-3.9-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.06-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.77 2.71 1.26 3.38.96.11-.75.41-1.26.74-1.55-2.57-.29-5.27-1.29-5.27-5.72 0-1.27.45-2.31 1.19-3.12-.12-.29-.52-1.47.11-3.06 0 0 .97-.32 3.18 1.19a11 11 0 0 1 5.79 0c2.21-1.51 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.06.74.81 1.18 1.85 1.18 3.12 0 4.45-2.71 5.43-5.29 5.71.42.36.79 1.07.79 2.15v3.25c0 .31.21.67.8.56A11.55 11.55 0 0 0 12 .7Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M20.9 1.2H3.1a1.8 1.8 0 0 0-1.8 1.78v18.04c0 .98.8 1.78 1.8 1.78h17.8c1 0 1.8-.8 1.8-1.78V2.98c0-.98-.8-1.78-1.8-1.78zM7.64 19.6H4.4V9.22h3.24zm-1.62-11.8a1.89 1.89 0 1 1 0-3.78 1.89 1.89 0 0 1 0 3.78zM19.6 19.6h-3.24v-5.05c0-1.21-.02-2.76-1.68-2.76-1.69 0-1.95 1.32-1.95 2.67v5.14H9.5V9.22h3.1v1.42h.05c.43-.82 1.5-1.68 3.09-1.68 3.28 0 3.86 2.16 3.86 4.97z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.3" width="20" height="15.4" rx="2.7"/><path d="m3 6 8 6q1 .79 2 0l8-6"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/><path d="M14 2v6h5M9 12h6M9 16h6"/></symbol>
+    <symbol id="read" viewBox="0 0 24 24"><path d="M12 5Q8 2 2 4v15q5-2 10 1 5-3 10-1V4q-6-2-10 1v15"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.45"/><rect x="14" y="3" width="7" height="7" rx="1.45"/><rect x="3" y="14" width="7" height="7" rx="1.45"/><rect x="14" y="14" width="7" height="7" rx="1.45"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4.6 16H4q-1.6 0-1.6-2V4q0-2 2-2H14q2 0 2 2v.6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="show" viewBox="0 0 24 24"><path d="M2 12s3.8-7.5 10-7.5S22 12 22 12s-3.8 7.5-10 7.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3.1"/></symbol>
+  </svg>
+  <a class="skip" href="#home" data-en="Skip to content">Aller au contenu</a>
+  <header id="top">
+    <div class="wrap topbar">
+      <a class="logo" href="#home" aria-label="Baptiste Ribeyrol">BR<span>.</span></a>
+      <nav id="nav" aria-label="Navigation">
+        <a href="#home" aria-current="location" data-en="Home">Accueil</a>
+        <a href="#projects" data-en="Projects">Projets</a>
+        <a href="#experience" data-en="Experience">Parcours</a>
+        <a href="#contact" data-en="Contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <div class="social">
+          <a aria-label="GitHub" href="https://github.com/BR-12-09" target="_blank" rel="noopener"><svg><use href="#github"/></svg></a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/in/baptiste-ribeyrol/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg></a>
+        </div>
+        <button id="cv" class="cv-link" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#doc"/></svg>CV</button>
+        <div class="languages" role="group" aria-label="Langue / Language"><button lang="fr" aria-label="Français" aria-pressed="true" id="fr">FR</button><span>/</span><button lang="en" aria-label="English" aria-pressed="false" id="en">EN</button></div>
+        <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg><use href="#bars"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-labelledby="name">
+      <canvas id="wave" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <div class="meta"><span class="availability" data-en="Available now">Disponible dès maintenant</span><span class="place"><svg><use href="#pin"/></svg><span data-en="Paris Region, France">Île-de-France</span></span></div>
+          <h1 id="name">Baptiste Ribeyrol<span>.</span></h1>
+          <p class="role" data-en="Data Science &amp; AI Engineer">Ingénieur Data Science &amp; IA</p>
+          <p class="summary" data-en="At Thales, I used language models to turn requirements into test scenarios. At DotVision, I built race alerts using real-time GPS data.">Chez Thales, j’ai utilisé des modèles de langage pour générer des scénarios de test. Chez DotVision, j’ai créé des alertes de course à partir de données GPS en temps réel.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects"><svg><use href="#grid"/></svg><span data-en="View projects">Voir mes projets</span></a>
+            <a class="btn outline" href="#contact"><svg><use href="#mail"/></svg><span data-en="Get in touch">Me contacter</span></a>
+          </div>
+        </div>
+        <div class="portrait"><img src="assets/baptiste.png" alt="Baptiste Ribeyrol" width="460" height="460" fetchpriority="high"></div>
+      </div>
+    </section>
+    <section id="projects" aria-labelledby="project-title" class="section wrap">
+      <div class="heading">
+        <h2 id="project-title"><span data-en="Selected projects">Projets sélectionnés</span><b>.</b></h2>
+        <a class="more" href="https://github.com/BR-12-09?tab=repositories" target="_blank" rel="noopener"><svg><use href="#github"/></svg><span data-en="All repositories">Tous mes dépôts</span></a>
+      </div>
+      <div class="cards" id="cards"></div>
+      <noscript><a href="https://github.com/BR-12-09">Découvrir mes projets sur GitHub · View projects on GitHub</a></noscript>
+    </section>
+    <section id="experience" class="path section" aria-labelledby="path-title">
+      <div class="wrap journey">
+        <div><h2 id="path-title"><span data-en="Experience">Parcours</span><b>.</b></h2>
+        <p data-en="My engineering degree at ESIEE Paris combined machine learning, statistics and software development. Two internships put those skills to work.">À l’ESIEE Paris, j’ai étudié le machine learning, les statistiques et le développement logiciel. Mes deux stages m’ont permis de les mettre en pratique.</p></div>
+        <div class="entries">
+         <article><div><h3>Thales</h3><time>2026</time></div>
+            <h4 data-en="Data &amp; AI Engineering Intern">Stage de fin d’études · Ingénieur Data &amp; IA</h4>
+            <p data-en="I built a Python prototype to turn plain-language requirements into test scenarios written in an internal language. It retrieves rules and examples from technical documentation, then checks each scenario against those rules before running it.">J’ai développé un prototype Python pour traduire des besoins métier en scénarios de test dans un langage interne. Le système retrouve les règles et exemples utiles dans la documentation technique, puis vérifie la conformité des scénarios avant leur exécution.</p>
+            <div class="stack">Python · LLM · RAG</div></article>
+          <article><div><h3>DotVision</h3><time>2025</time></div>
+            <h4 data-en="Data Engineering Intern">Stage · Data Engineer</h4>
+            <p data-en="I wrote SQL functions for live race commentary. Restructuring the JSON payloads reduced the data sent to the model by over 40%. I also built a C# alert service that handles late GPS updates without sending duplicate notifications.">J’ai écrit des fonctions SQL pour générer des commentaires sportifs en direct. En réorganisant les données JSON, j’ai réduit de plus de 40 % le volume transmis au modèle. Mon service d’alertes en C# évite les doublons quand des positions GPS arrivent en retard.</p>
+            <div class="stack">SQL Server · C# · Hangfire · OpenAI</div></article>
+          <article><div><h3>ESIEE Paris</h3><time>2021 – 2026</time></div>
+            <h4 data-en="Engineering degree in Data Science &amp; AI">Diplôme d’ingénieur · Data Science &amp; IA</h4>
+            <p data-en="I also spent a semester at the University of Cyprus in 2023, studying networks, operating systems and entrepreneurship.">J’ai aussi passé un semestre à l’Université de Chypre en 2023, où j’ai étudié les réseaux, les systèmes d’exploitation et l’entrepreneuriat.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="wrap section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span data-en="Get in touch">Me contacter</span><b>.</b></h2>
+      <p data-en="I’m looking for a role in applied AI, data science or data engineering, including consulting. I prefer a permanent position and am open to fixed-term roles in France or abroad.">Je cherche un poste en IA appliquée, data science ou data engineering, y compris dans le conseil. Je privilégie un CDI et reste ouvert aux CDD, en France ou à l’étranger.</p>
+      <div class="contact-links">
+        <div class="address"><a href="mailto:b.ribeyrol@free.fr"><svg><use href="#mail"/></svg>b.ribeyrol@free.fr</a><button type="button" id="copy-mail" aria-label="Copier l’adresse e-mail"><svg><use href="#copy"/></svg></button></div>
+        <a href="https://www.linkedin.com/in/baptiste-ribeyrol/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+        <a href="https://github.com/BR-12-09" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
+      </div>
+      <div id="copy-note" role="status"></div>
+      <div class="downloads">
+        <strong data-en="Download my CV">Télécharger mon CV</strong>
+        <a download href="cv/Baptiste-Ribeyrol-CV-FR.pdf" hreflang="fr" lang="fr"><svg aria-hidden="true"><use href="#doc"/></svg>Français <span>PDF</span></a>
+        <a download href="cv/Baptiste-Ribeyrol-CV-EN.pdf" hreflang="en" lang="en"><svg aria-hidden="true"><use href="#doc"/></svg>English <span>PDF</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© Baptiste Ribeyrol</span><button data-en="Credits" id="credits">Crédits</button><a href="#home" data-en="Back to top">Haut de page</a></footer>
+  <dialog id="detail" aria-labelledby="modal-title">
+    <div class="modal-head"><h2 id="modal-title"></h2><button id="exit" aria-label="Fermer" autofocus><svg><use href="#close"/></svg></button></div>
+    <div class="body" id="detail-body"></div>
+  </dialog>
+</body>
+</html>

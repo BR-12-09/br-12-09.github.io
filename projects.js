@@ -1,0 +1,27 @@
+// Cards appear in this order. A project can link to code, a case study or both.
+const screens=()=>[
+  {id:"parkinson",img:"parkinson",study:"parkinson",kind:t("IA générative","Generative AI"),
+    name:t("Un chatbot sur la maladie de Parkinson","A chatbot about Parkinson’s disease"),
+    text:t("J’ai testé BLOOMZ en français et ajusté ses paramètres de génération. Notre équipe a ensuite adopté le RAG pour appuyer les réponses sur six sources médicales.","I evaluated BLOOMZ in French and tuned its generation settings. Our team then adopted RAG to ground the chatbot’s answers in six medical sources."),
+    tools:"LangChain · FAISS · Cohere Command R+ · FastAPI",action:t("Lire l’étude de cas","Read case study")},
+  {id:"bitcoin",repo:"bitcoin-price-direction",img:"bitcoin",kind:"Machine learning",
+    name:t("Prédire la tendance du Bitcoin","Predicting Bitcoin price direction"),
+    text:t("Le cours du Bitcoin sera-t-il plus élevé dans une heure ? Sur 17 413 heures de test, mon modèle obtient 53,40 % de bonnes prédictions, contre 51,25 % pour la référence.","Will Bitcoin close higher in an hour? My model reached 53.40% accuracy over 17,413 test hours, compared with a 51.25% baseline."),
+    tools:"Python · PySpark · Spark ML",action:t("Comparer les résultats","Compare results")},
+  {id:"deepfake",img:"deepfake",study:"deepfake",kind:t("Vision par ordinateur","Computer vision"),
+    name:t("Détection de deepfakes","Deepfake detection"),
+    text:t("En équipe de quatre, j’ai conçu et entraîné un réseau de neurones convolutif pour distinguer les images authentiques des images manipulées.","I worked in a team of four to design and train a convolutional neural network that distinguishes original images from altered ones."),
+    tools:"Python · Deep learning · CNN",action:t("Lire l’étude de cas","Read case study")},
+  {id:"motogp",repo:"motogp-data-explorer",img:"brno",kind:"Data engineering",
+    name:"MotoGP Data Explorer",
+    text:t("Un numéro ou quelques lettres suffisent pour retrouver un pilote et suivre ses changements d’écurie. La recherche couvre les 22 titulaires de la saison 2025.","Look up a rider by number or part of a name, then trace their team changes. The search covers all 22 full-time riders from the 2025 season."),
+    tools:"Scrapy · MongoDB · Elasticsearch · Flask",action:t("Essayer la recherche","Try the search")},
+  {id:"energy",repo:"france-electricity-dashboard",img:"energy",kind:t("Visualisation de données","Data visualisation"),
+    name:t("Production électrique en France","Electricity generation in France"),
+    text:t("Avec Vladislav Senechal, j’ai cartographié la production de six filières sur le réseau Enedis. Le tableau de bord couvre 94 départements de 2011 à 2023.","Vladislav Senechal and I mapped six sources of power on the Enedis grid. Our dashboard covers 94 French departments from 2011 to 2023."),
+    tools:"Python · Dash · Plotly · Folium",action:t("Explorer les données","Explore the data")},
+  {id:"tutoring",repo:"tutoring-platform",img:"tutoring",kind:t("Développement full-stack","Full-stack development"),
+    name:t("Réservation de cours particuliers","Tutoring platform"),
+    text:t("L’élève choisit un cours, le tuteur confirme le créneau. Si deux élèves réservent au même instant, une seule demande est enregistrée.","Students choose a lesson and tutors confirm the time slot. When two students book at the same instant, only one request goes through."),
+    tools:"FastAPI · PostgreSQL · SQLAlchemy · Docker",action:t("Tester la réservation","Try a booking")}
+];
